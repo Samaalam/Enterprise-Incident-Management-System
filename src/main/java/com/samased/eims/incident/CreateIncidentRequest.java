@@ -1,0 +1,1 @@
+package com.samased.eims.incident; import jakarta.validation.constraints.*; public record CreateIncidentRequest(@NotBlank @Size(max=160) String title,@NotBlank @Size(max=4000) String description,@NotNull IncidentPriority priority){}
